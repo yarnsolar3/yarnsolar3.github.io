@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>葫芦侠官网网页版_葫芦侠网页版入口_葫芦侠官网在线体验</title>
+<meta name="description" content="葫芦侠官网网页版入口导航，汇集葫芦侠网页版功能介绍、在线使用说明、常见问题与版本动态，帮助用户快速了解葫芦侠官网网页版的便捷体验与安全使用要点。">
+<meta name="keywords" content="葫芦侠官网网页版,葫芦侠网页版入口,葫芦侠官网,葫芦侠在线,葫芦侠网页版下载">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="format-detection" content="telephone=no">
+<!-- Open Graph -->
+<meta property="og:title" content="葫芦侠官网网页版_葫芦侠网页版入口_葫芦侠官网在线体验">
+<meta property="og:description" content="一站式了解葫芦侠官网网页版的功能、入口、在线使用方法与版本动态。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f8a5b;
+  --brand-dark:#146b45;
+  --brand-light:#e3f4ec;
+  --accent:#f2711c;
+  --accent-light:#fff1e6;
+  --ink:#16241d;
+  --ink-2:#3e5548;
+  --ink-3:#6a8274;
+  --line:#d9e6df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,70,48,.08);
+  --radius:16px;
+  --max:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(var(--max),92%);margin-inline:auto;}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand-dark);flex:0 0 auto;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#35b97c);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  box-shadow:0 6px 16px rgba(31,138,91,.35);
+  flex:0 0 auto;
+}
+.logo small{display:block;font-size:.6rem;font-weight:600;color:var(--ink-3);letter-spacing:1px;line-height:1;}
+.site-nav{margin-left:auto;}
+.site-nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;margin-left:auto;
+  padding:0;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -10%,#d4f0e2 0%,rgba(212,240,226,0) 60%),
+    radial-gradient(760px 420px at 5% 110%,#ffe6d2 0%,rgba(255,230,210,0) 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(1.4rem,3vw,3rem);align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);
+  line-height:1.25;margin:.4rem 0 1rem;letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:36em;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.6px;
+  padding:.32rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,138,91,.28);}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,138,91,.34);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);background:var(--brand-light);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:var(--ink-3);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.floating-note{
+  position:absolute;left:-10px;bottom:18px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);
+  font-size:.82rem;color:var(--ink-2);font-weight:600;
+  display:flex;align-items:center;gap:.5rem;
+}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#27c07a;box-shadow:0 0 0 4px rgba(39,192,122,.2);}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--accent);background:var(--accent-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin:0 0 .6rem;}
+.section-head p{margin:0;color:var(--ink-2);}
+.alt-band{background:#fff;border-block:1px solid var(--line);}
+
+/* ---------- feature grid ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.feature-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature-card:hover,.feature-card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe2d2;
+}
+.feature-card .ic{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;font-weight:800;
+}
+.feature-card:nth-child(2n) .ic{background:var(--accent-light);color:#c25a0c;}
+.feature-card h3{font-size:1.06rem;margin:0 0 .5rem;}
+.feature-card p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px;
+}
+.step h3{font-size:1rem;margin:.35rem 0 .45rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- filter / faq / news ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-field{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .9rem;
+}
+.search-field input{
+  border:0;outline:0;font-family:inherit;font-size:.88rem;padding:.3rem 0;
+  background:transparent;color:var(--ink);width:min(210px,42vw);
+}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.news-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.tagline{font-size:.74rem;font-weight:800;color:var(--accent);letter-spacing:.8px;margin-bottom:.4rem;}
+.news-body h3{font-size:1.02rem;margin:0 0 .5rem;line-height:1.45;}
+.news-body p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .78rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.34rem;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.is-liked{background:#ffe9ee;border-color:#f6a6bb;color:#c0204f;}
+.act.is-saved{background:#fff5e6;border-color:#f5c88a;color:#a5650f;}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q{background:var(--brand-light);color:var(--brand-dark);}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.93rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* ---------- article / more text ---------- */
+.article-cols{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start;}
+.article-cols h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .8rem;}
+.article-cols p{color:var(--ink-2);margin:0 0 1rem;}
+.aside-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-panel h3{margin:0 0 .8rem;font-size:1.02rem;}
+.aside-panel ul{margin:0;padding:0;list-style:none;display:grid;gap:.7rem;}
+.aside-panel li{
+  display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2);
+  padding-bottom:.7rem;border-bottom:1px dashed var(--line);
+}
+.aside-panel li:last-child{padding-bottom:0;border-bottom:0;}
+.aside-panel li b{color:var(--brand-dark);flex:0 0 auto;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#2aa66c 70%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(20,107,69,.25);
+}
+.cta h2{color:#fff;font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .7rem;}
+.cta p{color:rgba(255,255,255,.88);margin:0 0 1.2rem;}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);}
+.cta .btn-ghost:hover{background:#eafaf2;color:var(--brand-dark);}
+.cta-meta{font-size:.85rem;color:rgba(255,255,255,.8);}
+.cta-meta strong{display:block;font-size:1.6rem;color:#fff;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#12251c;color:#c8dbd0;padding:2.6rem 0 1.4rem;margin-top:2rem;
+  font-size:.88rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#c8dbd0;}
+.site-footer a:hover,.site-footer a:focus{color:#7ee2ad;}
+.footer-brand p{color:#9db7ab;margin:.6rem 0 0;max-width:24rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa89c;font-size:.82rem;
+}
+
+/* ---------- toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16241d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,28,20,.55);
+  display:none;place-items:center;padding:1.2rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p,.modal li{color:var(--ink-2);font-size:.92rem;}
+.modal ul{padding-left:1.1rem;margin:.4rem 0 .9rem;}
+.modal-close{
+  margin-top:.6rem;width:100%;background:var(--brand);color:#fff;border:0;
+  padding:.7rem;border-radius:12px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.modal-close:hover{background:var(--brand-dark);}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,138,91,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .hero-visual img{aspect-ratio:16/9;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .article-cols{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.9rem 5%;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.15rem;}
+  .site-nav a{padding:.7rem .9rem;border-radius:10px;font-size:.96rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .hero-stats strong{font-size:1.2rem;}
+  .news-grid{grid-template-columns:1fr;}
+  .search-field{margin-left:0;width:100%;}
+  .search-field input{width:100%;}
+  .feature-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .floating-note{left:8px;bottom:8px;font-size:.76rem;padding:.55rem .75rem;}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;}
+  .hero-stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="葫芦侠官网网页版 首页">
+      <span class="logo-mark" aria-hidden="true">葫</span>
+      <span>葫芦侠官网网页版<small>HU LU XIA · WEB</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">功能亮点</a></li>
+        <li><a href="#howto">使用流程</a></li>
+        <li><a href="#updates">版本动态</a></li>
+        <li><a href="#guide">网页版解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge">官方信息 · 网页版专题</span>
+        <h1 id="hero-title">葫芦侠官网网页版，把工具与社区装进浏览器</h1>
+        <p class="hero-lead">不必安装厚重客户端，打开浏览器即可进入<strong>葫芦侠官网网页版</strong>的使用场景。本页汇总网页版的入口逻辑、核心功能、在线操作流程与版本变化，帮助新老朋友在手机、平板与电脑之间顺畅切换，快速找到自己需要的资源与讨论。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#howto">查看使用流程</a>
+          <a class="btn btn-ghost" href="#features">了解功能亮点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3 端</strong><span>手机 / 平板 / 电脑自适应</span></div>
+          <div><strong>12 项</strong><span>网页版常用能力上线</span></div>
+          <div><strong>7×24</strong><span>在线入口持续可用</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" width="1200" height="800" alt="用户正在用笔记本电脑浏览葫芦侠官网网页版的界面" loading="eager" decoding="async">
+        <div class="floating-note"><span class="dot-live" aria-hidden="true"></span>网页版入口状态正常 · 2026/12/03</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FEATURES</span>
+        <h2 id="features-title">网页版为什么值得一试</h2>
+        <p>相比传统客户端，葫芦侠网页版把安装成本降到最低，同时保留了社区浏览、资源检索与账号同步等最常用的能力。下面六项能力，构成网页版的日常使用骨架。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">⚡</div>
+          <h3>免安装即开即用</h3>
+          <p>打开链接即可进入页面，不占用本地存储，也不依赖系统版本。遇到临时需求时，网页版是最快的一种解决路径。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">🔎</div>
+          <h3>检索与分类清晰</h3>
+          <p>网页版将内容按主题、类型与热度重新归类，配合站内搜索，可以直接跳到目标条目，减少在列表里来回翻找的时间。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">👤</div>
+          <h3>账号体系衔接</h3>
+          <p>在官网网页版登录后，个人资料、收藏与浏览记录可以保持一致，换设备时不必重新熟悉界面布局与个人设置。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">💬</div>
+          <h3>社区互动轻量化</h3>
+          <p>评论、点赞、收藏这些互动动作被压缩成一次点击，网页端也能完成讨论，不必为了说一句话而启动更大的程序。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">🛡️</div>
+          <h3>入口来源可核对</h3>
+          <p>官网网页版强调入口的唯一性与可核对性，页面会提示访问路径与版本信息，降低误入非官方页面的概率。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ic" aria-hidden="true">📱</div>
+          <h3>多端一致的体验</h3>
+          <p>无论是竖屏手机还是宽屏显示器，网页版都采用流式布局与自适应断点，文字、卡片与按钮保持统一节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO -->
+  <section id="howto" class="alt-band" aria-labelledby="howto-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">STEPS</span>
+        <h2 id="howto-title">四步完成葫芦侠网页版的第一次使用</h2>
+        <p>初次接触网页版的用户，按照下面四个步骤操作，基本可以在几分钟内完成从进入到个性化设置的完整流程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>核对官方入口</h3>
+          <p>从可信渠道确认葫芦侠官网网页版地址，进入后留意页面标识与版本号，避免收藏到失效或仿冒链接。</p>
+        </article>
+        <article class="step">
+          <h3>选择访问方式</h3>
+          <p>手机端建议使用横竖屏自适应的浏览器；电脑端可直接使用主流桌面浏览器，并按习惯调整缩放比例。</p>
+        </article>
+        <article class="step">
+          <h3>登录与同步</h3>
+          <p>登录账号后，网页版会同步个人资料与收藏列表，并显示本次会话的设备信息，方便确认是本人操作。</p>
+        </article>
+        <article class="step">
+          <h3>按需筛选内容</h3>
+          <p>结合分类标签与关键词过滤，把最常看的内容固定下来；后续再次打开时，能更快回到熟悉的位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATES -->
+  <section id="updates" aria-labelledby="updates-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="updates-title">版本动态与使用资讯</h2>
+        <p>关注网页版的最新变化，可以按标签筛选条目，也可以在上方输入关键词直接过滤。点击卡片上的按钮，可对内容做出反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="update" aria-pressed="false" type="button">版本更新</button>
+        <button class="chip" data-filter="guide" aria-pressed="false" type="button">使用指南</button>
+        <button class="chip" data-filter="safety" aria-pressed="false" type="button">安全提示</button>
+        <span class="search-field">
+          <label for="newsSearch" class="sr-only">搜索资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索资讯关键词" autocomplete="off">
+        </span>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-type="update" data-keywords="网页版 更新 入口 同步 界面">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="程序员在显示器前查看葫芦侠网页版的更新日志" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">版本更新</span>
+            <h3>网页版界面刷新，列表加载更顺滑</h3>
+            <p>本次调整优化了长列表的渲染顺序，滚动时不再出现明显跳动。分类标签与筛选条的位置同步上移，让常用入口更容易触达。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="128" aria-pressed="false">👍 赞 <span class="num">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-type="guide" data-keywords="登录 同步 账号 设置 指南">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="用户在多人协作场景中演示葫芦侠官网网页版的登录与同步流程" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">使用指南</span>
+            <h3>账号同步机制说明与常见设置建议</h3>
+            <p>网页版登录后会读取账号下的基础资料与收藏列表，若发现内容不一致，可先确认当前设备与登录状态是否处于同一会话。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="96" aria-pressed="false">👍 赞 <span class="num">96</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-type="safety" data-keywords="安全 入口 核对 风险 提示">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="锁形图标与网络界面，提示核对葫芦侠官网网页版的入口安全" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">安全提示</span>
+            <h3>如何识别正确的网页版入口</h3>
+            <p>建议通过官网标识、页面版本号与官方公告进行交叉确认。对来源不明的跳转链接保持警惕，是使用网页版时最基本的一步。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="143" aria-pressed="false">👍 赞 <span class="num">143</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-type="guide" data-keywords="搜索 筛选 标签 分类 效率">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="用户在笔记本电脑上使用葫芦侠网页版的搜索与标签筛选功能" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">使用指南</span>
+            <h3>用标签筛选提升检索效率的三个习惯</h3>
+            <p>先按大类收窄范围，再用关键词精确定位，最后把常用结果加入收藏。这个顺序能显著减少重复翻页，也便于后续整理。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="72" aria-pressed="false">👍 赞 <span class="num">72</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-type="update" data-keywords="手机 适配 移动端 布局 更新">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="手持手机展示葫芦侠官网网页版移动端适配效果" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">版本更新</span>
+            <h3>移动端适配加强，小屏浏览更省力</h3>
+            <p>针对窄屏设备重新调整了卡片间距与字号比例，底部操作区不再遮挡正文；折叠导航的展开动画也做了简化处理。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="88" aria-pressed="false">👍 赞 <span class="num">88</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-type="safety" data-keywords="隐私 账号 登录 安全 提示">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="用户在公共设备上使用浏览器，提示葫芦侠网页版账号安全注意事项" loading="lazy" decoding="async">
+          <div class="news-body">
+            <span class="tagline">安全提示</span>
+            <h3>公共设备浏览后的退出与清理建议</h3>
+            <p>在共享电脑上使用网页版后，记得退出登录并清理浏览器缓存；若使用他人设备，建议开启无痕模式以降低信息残留。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="110" aria-pressed="false">👍 赞 <span class="num">110</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE ARTICLE -->
+  <section id="guide" class="alt-band" aria-labelledby="guide-title">
+    <div class="wrap article-cols">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.4px;color:#f2711c;background:#fff1e6;padding:.22rem .7rem;border-radius:999px;margin-bottom:.6rem;">GUIDE</span>
+        <h2 id="guide-title">葫芦侠官网网页版解析：它解决的是什么问题</h2>
+        <p>很多人第一次听说葫芦侠，是从客户端开始的；而当使用场景变成临时查资料、借用他人设备或者只是想快速看一眼内容时，网页版的价值才真正显现。它把原本需要下载安装的流程压缩成一次页面访问，把注意力重新交还给内容本身。</p>
+        <p>从产品结构上看，葫芦侠官网网页版承担了三层角色：第一层是入口层，负责把访问者安全、准确地引导到正确页面；第二层是阅读层，强调列表清晰、筛选方便、加载稳定；第三层是连接层，通过账号体系把网页端与其它终端的个人数据衔接起来。三者叠加，网页版才不是一个孤立的展示页，而是一条可用的日常路径。</p>
+        <p>在实际使用中，网页版更适合明确目标明确的场景，例如你已经知道大致分类，希望通过关键词快速定位；或者你需要在多个设备之间临时切换，不想反复登录安装。相比之下，需要长时间沉浸式浏览、频繁进行复杂操作的场景，客户端依旧有其优势。两者并不是替代关系，而是同一账号下的两种选择。</p>
+        <p>关于搜索与筛选，网页版的设计思路是“先收窄再精确定位”。分类标签负责收窄，关键词搜索负责定位，收藏负责固化结果。建议把这三个动作养成固定顺序，长期使用后会明显感觉到查找效率的提升。对内容质量有要求的用户，也可以借助热度排序与更新时间，判断一条内容是否值得点开。</p>
+        <p>最后需要提醒的是，网页版的使用体验与浏览器环境关系密切。清除缓存、启用脚本拦截、网络代理等设置都可能影响页面表现。如果出现加载异常，优先尝试刷新页面、更换浏览器或暂时关闭相关扩展，再判断是否为入口或账号问题。</p>
+      </div>
+      <aside class="aside-panel" aria-label="网页版使用要点">
+        <h3>网页版使用要点</h3>
+        <ul>
+          <li><b>入口</b><span>认准官网标识与版本信息，避免来源不明的跳转链接。</span></li>
+          <li><b>登录</b><span>登录后可同步收藏与浏览记录，公共设备用完记得退出。</span></li>
+          <li><b>检索</b><span>先分类后关键词，最后收藏固化，减少重复翻找。</span></li>
+          <li><b>适配</b><span>手机横竖屏、平板、电脑均支持流式布局自适应。</span></li>
+          <li><b>排障</b><span>加载异常先刷新或换浏览器，再排查缓存与扩展。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于葫芦侠官网网页版的常见问题</h2>
+        <p>以下问题整理自用户反馈较高的疑点，涵盖入口、登录、性能与安全等方面，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">葫芦侠官网网页版和客户端有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">两者共享同一套账号体系与内容资源，区别主要在形态与使用场景。网页版无需安装、即开即用，适合快速检索与临时浏览；客户端在长时使用、复杂操作和本地体验上更完整。日常可以根据场景自由切换。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">忘记密码或无法登录网页版怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先使用账号绑定的方式找回密码，并按页面提示完成验证。如果验证通过后仍无法登录，可检查当前浏览器是否拦截了必要的脚本或缓存了旧会话，清除后重新尝试，问题通常即可解决。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版在手机上为什么显示不完整？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数情况与浏览器缩放比例或极简模式有关。建议将页面缩放恢复为默认值，关闭强制缩放类设置；若使用了内置浏览器，可尝试切换到系统浏览器访问，页面会按屏幕宽度重新排版。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版会自动保存我的账号信息吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">登录状态由浏览器与账号策略共同决定。个人设备上可按习惯选择是否记住登录；公共设备建议使用无痕模式，并在离开前手动退出登录，避免他人直接看到个人收藏与浏览记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有时加载速度会变慢？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">加载速度与网络状况、浏览器扩展以及页面资源量都有关系。可以尝试刷新页面、切换网络环境、暂停广告与脚本拦截类扩展进行对比测试，也可以观察是否为高峰时段的临时波动。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">把常用入口收进收藏夹，下一次更快到达</h2>
+          <p>确认官方入口后，将葫芦侠官网网页版加入浏览器书签，配合账号登录与收藏功能，就能形成一套稳定、可复用的访问习惯。遇到版本变化时，再回到本页查看动态说明即可。</p>
+          <div class="hero-actions" style="margin-bottom:0;">
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <div class="cta-meta">
+          <strong>2026 / 12 / 03</strong>
+          本页信息更新时间<br>适用于网页版入口核对与使用参考
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>葫芦侠官网网页版</h3>
+        <p>专注梳理葫芦侠官网网页版的入口说明、功能解读与使用建议，帮助用户在浏览器中获得清晰、稳定的访问体验。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">功能亮点</a></li>
+          <li><a href="#howto">使用流程</a></li>
+          <li><a href="#updates">版本动态</a></li>
+          <li><a href="#guide">网页版解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#faq">如何核对官方入口</a></li>
+          <li><a href="#howto">首次使用四步流程</a></li>
+          <li><a href="#updates">移动端适配说明</a></li>
+          <li><a href="#faq">公共设备退出建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于网页版</h3>
+        <ul>
+          <li>支持手机、平板与电脑</li>
+          <li>登录后同步收藏与记录</li>
+          <li>关键词与标签双通道检索</li>
+          <li>入口信息以官方公告为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 葫芦侠官网网页版专题页 · 页面内容仅作使用参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p>你可以通过以下方式把本页推荐给朋友，也可以直接复制链接手动发送：</p>
+    <ul>
+      <li>复制页面链接后粘贴到聊天窗口</li>
+      <li>在支持系统分享的设备上直接调用分享面板</li>
+      <li>提醒对方核对入口信息后再登录账号</li>
+    </ul>
+    <p>分享前建议确认对方访问环境为可信网络，避免在公共设备上保存登录状态。</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  if (navToggle && siteNav) {
+    navToggle.addEventListener("click", function () {
+      var open = siteNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.setAttribute("aria-label", open ? "收起导航菜单" : "展开导航菜单");
+    });
+    siteNav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A" && window.innerWidth <= 768) {
+        siteNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "展开导航菜单");
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var newsGrid = document.getElementById("newsGrid");
+  var searchInput = document.getElementById("newsSearch");
+  var cards = newsGrid ? Array.prototype.slice.call(newsGrid.querySelectorAll(".news-card")) : [];
+  var activeFilter = "all";
+  var emptyNode = null;
+
+  function applyFilters() {
+    var q = (searchInput && searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+
+    cards.forEach(function (card) {
+      var type = card.getAttribute("data-type") || "";
+      var kw = (card.getAttribute("data-keywords") || "").toLowerCase();
+      var text = (card.textContent || "").toLowerCase();
+      var matchType = activeFilter === "all" || type === activeFilter;
+      var matchQuery = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchType && matchQuery;
+      card.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+
+    if (emptyNode) {
+      emptyNode.remove();
+      emptyNode = null;
+    }
+    if (visible === 0 && newsGrid) {
+      emptyNode = document.createElement("p");
+      emptyNode.className = "no-result";
+      emptyNode.textContent = "没有找到匹配的内容，试试更换关键词或切换分类标签。";
+      newsGrid.appendChild(emptyNode);
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      activeFilter = chip.getAttribute("data-filter") || "all";
+      applyFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener("input", applyFilters);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest ? e.target.closest(".like-btn") : null;
+    if (likeBtn) {
+      var numEl = likeBtn.querySelector(".num");
+      var base = parseInt(likeBtn.getAttribute("data-count") || "0", 10);
+      var liked = likeBtn.getAttribute("aria-pressed") === "true";
+      if (liked) {
+        likeBtn.setAttribute("aria-pressed", "false");
+        likeBtn.classList.remove("is-liked");
+        if (numEl) numEl.textContent = String(base);
+        showToast("已取消点赞");
+      } else {
+        likeBtn.setAttribute("aria-pressed", "true");
+        likeBtn.classList.add("is-liked");
+        if (numEl) numEl.textContent = String(base + 1);
+        showToast("感谢你的点赞");
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest ? e.target.closest(".save-btn") : null;
+    if (saveBtn) {
+      var saved = saveBtn.getAttribute("aria-pressed") === "true";
+      saveBtn.setAttribute("aria-pressed", saved ? "false" : "true");
+      saveBtn.classList.toggle("is-saved", !saved);
+      saveBtn.textContent = saved ? "☆ 收藏" : "★ 已收藏";
+      showToast(saved ? "已取消收藏" : "已加入收藏");
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqList = document.getElementById("faqList");
+  if (faqList) {
+    faqList.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest(".faq-q") : null;
+      if (!btn) return;
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  }
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  var copyBtn = document.getElementById("copyLinkBtn");
+  var shareBtn = document.getElementById("shareBtn");
+  var modal = document.getElementById("modal");
+  var modalClose = document.getElementById("modalClose");
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        resolve();
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      copyText(window.location.href).then(function () {
+        showToast("页面链接已复制到剪贴板");
+      }).catch(function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    });
+  }
+
+  if (shareBtn && modal) {
+    shareBtn.addEventListener("click", function () {
+      modal.classList.add("show");
+      if (modalClose) modalClose.focus();
+    });
+  }
+  if (modalClose && modal) {
+    modalClose.addEventListener("click", function () {
+      modal.classList.remove("show");
+    });
+  }
+  if (modal) {
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) modal.classList.remove("show");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && modal.classList.contains("show")) {
+        modal.classList.remove("show");
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 480) {
+        toTop.classList.add("show");
+      } else {
+        toTop.classList.remove("show");
+      }
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "葫芦侠官网网页版",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "葫芦侠官网网页版入口说明与使用指南，汇总网页版功能、流程、版本动态与常见问题。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "葫芦侠官网网页版专题页"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "#webpage",
+      "url": "https://example.com/",
+      "name": "葫芦侠官网网页版_葫芦侠网页版入口_葫芦侠官网在线体验",
+      "isPartOf": { "@id": "#website" },
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "description": "葫芦侠官网网页版功能亮点、使用流程、版本动态与常见问题解析。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "葫芦侠官网网页版和客户端有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两者共享账号体系与内容资源，网页版无需安装、即开即用，适合快速检索与临时浏览；客户端在长时使用与复杂操作上更完整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "网页版会自动保存我的账号信息吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "登录状态由浏览器与账号策略共同决定，个人设备可按习惯选择是否记住登录，公共设备建议使用无痕模式并在离开前退出登录。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
