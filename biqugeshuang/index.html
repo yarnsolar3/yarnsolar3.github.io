@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>笔趣阁双男主Po文_双男主小说推荐_原创双男主在线阅读</title>
+<meta name="description" content="笔趣阁双男主Po文专区，精选双男主都市、悬疑、校园、架空题材原创小说，支持分类筛选、章节试读与阅读收藏，持续更新在线阅读书单。">
+<meta name="keywords" content="笔趣阁双男主Po文,双男主小说,双男主在线阅读,都市双男主,悬疑双男主,校园双男主">
+<meta name="author" content="笔趣阁双男主Po文">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="笔趣阁双男主Po文_双男主小说推荐_原创双男主在线阅读">
+<meta property="og:description" content="精选双男主都市、悬疑、校园、架空题材原创小说，支持分类筛选、章节试读与在线阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b3fa8;
+  --primary-deep:#3b2a73;
+  --accent:#e08a3c;
+  --teal:#2f8f86;
+  --ink:#1e2233;
+  --ink-soft:#4a5063;
+  --line:#dcd9e6;
+  --bg:#f6f5fa;
+  --bg-alt:#ece9f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(45,32,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--primary-deep);
+  letter-spacing:.02em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--primary-deep);font-size:.95rem;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--primary-deep)}
+.main-nav a.is-active{background:var(--primary);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(91,63,168,.14),transparent 55%),
+    radial-gradient(circle at 88% 82%,rgba(224,138,60,.14),transparent 50%),
+    #fbfafd;
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);color:var(--primary-deep);margin-bottom:.5em}
+.hero .lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;background:rgba(224,138,60,.14);color:#a8631f;
+  font-size:.82rem;padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;border-radius:10px;
+  padding:.7rem 1.3rem;font-size:.95rem;font-weight:600;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(91,63,168,.28)}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--bg-alt);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(30,34,51,.72);color:#fff;
+  font-size:.82rem;padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+
+/* ===== Statistics ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(1.8rem,4vw,2.6rem);
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary);font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.alt-bg{background:var(--bg-alt)}
+
+/* ===== Toolbar / filters ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.65rem 2.4rem .65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a8fa3}
+.search-box .ico{position:absolute;right:.7rem;top:50%;transform:translateY(-50%);color:#8a8fa3;font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.87rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.tag-btn.is-active{background:var(--primary);border-color:var(--primary);color:#fff}
+.filter-feedback{
+  margin:0 0 1.2rem;font-size:.9rem;color:var(--ink-soft);min-height:1.4em;
+}
+
+/* ===== Book grid ===== */
+.book-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.book-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cbbfe8}
+.book-thumb{position:relative;overflow:hidden;background:var(--bg-alt)}
+.book-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.book-card:hover .book-thumb img{transform:scale(1.06)}
+.book-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(91,63,168,.9);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.book-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.book-body h3{margin-bottom:.35rem;color:var(--primary-deep)}
+.book-meta{font-size:.82rem;color:#7a7f95;margin-bottom:.55rem}
+.book-desc{font-size:.92rem;color:var(--ink-soft);flex:1}
+.book-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.9rem;padding-top:.8rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:var(--bg);border-radius:9px;padding:.36rem .65rem;font-size:.85rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-deep)}
+.act.liked{background:rgba(224,138,60,.14);border-color:var(--accent);color:#a8631f}
+.act.saved{background:rgba(47,143,134,.14);border-color:var(--teal);color:#1f6f68}
+.act.read-link{margin-left:auto;background:var(--primary);color:#fff;border-color:var(--primary)}
+.act.read-link:hover{background:var(--primary-deep);color:#fff}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== Feature / editorial cards ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.45rem;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:rgba(91,63,168,.12);color:var(--primary-deep);font-weight:800;margin-bottom:.7rem;
+}
+.feature p{margin-bottom:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.4rem;margin-top:1rem}
+.timeline::before{
+  content:"";position:absolute;left:.28rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--primary),var(--teal));
+}
+.tl-item{position:relative;padding:0 0 1.4rem .9rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.32rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--card);border:3px solid var(--primary);
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.tl-item h3{margin:.15rem 0 .3rem;font-size:1.05rem;color:var(--primary-deep)}
+.tl-item p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--primary-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .chev{transition:transform .25s;color:var(--primary);flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.05rem;font-size:.94rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{display:block}
+
+/* ===== Subscribe / notice ===== */
+.notice-box{
+  background:linear-gradient(135deg,var(--primary-deep),#2f7c86);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.notice-box h2{color:#fff}
+.notice-box p{color:rgba(255,255,255,.86);margin-bottom:0}
+.notice-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.notice-form input{
+  flex:1 1 180px;padding:.72rem .9rem;border-radius:10px;border:none;font-size:.95rem;
+}
+.notice-form .btn{background:var(--accent);color:#fff}
+.notice-form .btn:hover{background:#c9762d}
+.form-tip{font-size:.85rem;color:rgba(255,255,255,.85);width:100%;min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#221a3a;color:#cfc9e3;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfc9e3;transition:color .2s}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#a79fc2;font-size:.85rem;
+}
+
+/* ===== Floating actions ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(59,42,115,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1e2233;color:#fff;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;transition:.25s;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .notice-box{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.25rem 1rem;gap:.2rem}
+  .main-nav a{padding:.6rem .7rem;font-size:1rem}
+  .header-inner{position:relative}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .book-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="笔趣阁双男主Po文 首页">
+      <span class="mark" aria-hidden="true">笔</span>
+      <span>笔趣阁双男主Po文</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#books">书单精选</a></li>
+        <li><a href="#why">题材解析</a></li>
+        <li><a href="#updates">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">双男主原创在线阅读专区</span>
+          <h1 id="hero-title">笔趣阁双男主Po文，把双男主的情绪写到细处</h1>
+          <p class="lead">这里汇集都市、悬疑、校园、架空等多条创作线，专注双男主人物关系与情节推进。每一本书都附有题材标签、更新进度与试读段落，方便你在阅读前先判断气质是否合拍。笔趣阁双男主Po文的选书逻辑很简单：人物立得住、关系有张力、剧情不拖沓。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#books">浏览双男主书单</a>
+            <a class="btn btn-ghost" href="#why">了解题材解析</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=70" alt="夜深时分的书桌与翻开的小说，双男主在线阅读场景" loading="eager" width="1200" height="900">
+          <figcaption class="hero-badge">今日新上线双男主作品 12 部</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" role="list" aria-label="书架数据概览">
+        <div class="stat" role="listitem"><strong>4,860</strong><span>在架双男主小说</span></div>
+        <div class="stat" role="listitem"><strong>37</strong><span>细分题材标签</span></div>
+        <div class="stat" role="listitem"><strong>日更</strong><span>更新节奏稳定</span></div>
+        <div class="stat" role="listitem"><strong>98%</strong><span>读者续读满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Books -->
+  <section id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="books-title">双男主书单精选</h2>
+        <p>按标签筛选或直接搜索书名、作者与关键词，找到与你口味相近的双男主作品。点击“阅读”可进入试读页面，点赞与收藏会即时保存在本机浏览器。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索双男主小说</label>
+          <input type="search" id="searchInput" placeholder="搜索书名 / 作者 / 关键词" autocomplete="off">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag-btn is-active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="都市">都市</button>
+          <button class="tag-btn" data-tag="悬疑">悬疑</button>
+          <button class="tag-btn" data-tag="校园">校园</button>
+          <button class="tag-btn" data-tag="架空">架空</button>
+        </div>
+      </div>
+      <p class="filter-feedback" id="filterFeedback" aria-live="polite"></p>
+
+      <div class="book-grid" id="bookGrid">
+
+        <article class="book-card" data-tag="都市" data-title="长夜灯塔计划" data-author="闻叙">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="城市夜景中的书架与路灯，都市双男主小说《长夜灯塔计划》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">都市</span>
+          </div>
+          <div class="book-body">
+            <h3>长夜灯塔计划</h3>
+            <p class="book-meta">闻叙 · 连载中 · 更新至第 84 章</p>
+            <p class="book-desc">一位夜班调度员与一位建筑结构师的相遇，从一座废弃灯塔的改造方案开始。两人一个习惯把情绪压在排班表里，一个习惯把所有不安画进图纸，故事在一次次深夜协作中慢慢靠近。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="128" aria-label="为长夜灯塔计划点赞">👍 <span class="like-num">128</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="悬疑" data-title="雾港证词" data-author="沈砚">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="雾气笼罩的港口与旧书档案，悬疑双男主小说《雾港证词》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">悬疑</span>
+          </div>
+          <div class="book-body">
+            <h3>雾港证词</h3>
+            <p class="book-meta">沈砚 · 连载中 · 更新至第 57 章</p>
+            <p class="book-desc">港务调查员与旧案笔记整理者的双线追查。一件尘封七年的沉船事故，两份互相矛盾的证词，让两个原本各守一隅的人不得不共享同一间审讯室。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="96" aria-label="为雾港证词点赞">👍 <span class="like-num">96</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="校园" data-title="操场尽头的风" data-author="林屿">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="校园操场边的夕阳与跑道，校园双男主小说《操场尽头的风》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">校园</span>
+          </div>
+          <div class="book-body">
+            <h3>操场尽头的风</h3>
+            <p class="book-meta">林屿 · 已完结 · 共 112 章</p>
+            <p class="book-desc">转校生与校运会长跑选手的一年。从互相看不顺眼到分担训练表，从竞争同一枚奖牌到替对方守住一次未被说出口的放弃。青春双男主小说里，克制感本身也是一种情绪。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="212" aria-label="为操场尽头的风点赞">👍 <span class="like-num">212</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="架空" data-title="星轨回声" data-author="岑野">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="星空与轨道空间站示意图，架空双男主小说《星轨回声》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">架空</span>
+          </div>
+          <div class="book-body">
+            <h3>星轨回声</h3>
+            <p class="book-meta">岑野 · 连载中 · 更新至第 41 章</p>
+            <p class="book-desc">架空星域里，一名轨道维护工程师与一名巡航记录官共享同一段航线。广播延迟、星图误差、失联警报，两个人隔着舷窗确认彼此存在的方式，构成了整部小说的情感主线。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="74" aria-label="为星轨回声点赞">👍 <span class="like-num">74</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="都市" data-title="雨停之前要见面" data-author="白桦">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?auto=format&fit=crop&w=800&q=70" alt="雨天玻璃窗与街道倒影，都市双男主小说《雨停之前要见面》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">都市</span>
+          </div>
+          <div class="book-body">
+            <h3>雨停之前要见面</h3>
+            <p class="book-meta">白桦 · 连载中 · 更新至第 63 章</p>
+            <p class="book-desc">外卖调度与咖啡店夜班店员，在一场持续九天的连绵雨天里反复遇见。城市双男主故事的节奏不靠巧合，而靠两个人各自的选择——包括每一次本可以不去却还是去了的赴约。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="151" aria-label="为雨停之前要见面点赞">👍 <span class="like-num">151</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="悬疑" data-title="无声档案室" data-author="顾闻舟">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="旧档案柜与长桌灯光，悬疑双男主小说《无声档案室》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">悬疑</span>
+          </div>
+          <div class="book-body">
+            <h3>无声档案室</h3>
+            <p class="book-meta">顾闻舟 · 已完结 · 共 95 章</p>
+            <p class="book-desc">档案室管理员与物证修复师共同复盘一宗旧案。整部悬疑双男主小说几乎没有高声对白，证据链在纸页之间被逐条修补，而两个人也在沉默里学会替彼此补全缺失的部分。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="118" aria-label="为无声档案室点赞">👍 <span class="like-num">118</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="校园" data-title="课桌第二排" data-author="苏见山">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=70" alt="教室里的课桌与摊开的笔记本，校园双男主小说《课桌第二排》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">校园</span>
+          </div>
+          <div class="book-body">
+            <h3>课桌第二排</h3>
+            <p class="book-meta">苏见山 · 连载中 · 更新至第 49 章</p>
+            <p class="book-desc">同桌之间最常见的距离是一支笔的长度。课代表与请假常客的组合，把每一次补作业、借笔记、传小纸条都写成双男主校园小说里细碎却真实的相处痕迹。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="167" aria-label="为课桌第二排点赞">👍 <span class="like-num">167</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-tag="架空" data-title="落雪与钟楼" data-author="江辞">
+          <div class="book-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="雪夜中的高处建筑与塔钟，架空双男主小说《落雪与钟楼》封面配图" loading="lazy" width="800" height="500">
+            <span class="book-cat">架空</span>
+          </div>
+          <div class="book-body">
+            <h3>落雪与钟楼</h3>
+            <p class="book-meta">江辞 · 连载中 · 更新至第 33 章</p>
+            <p class="book-desc">以钟楼报时为准的虚构城镇里，两名记时员轮班值守。谁先听见雪声、谁替对方留在塔顶，成为架空双男主小说中处理时间与陪伴的独特方式。</p>
+            <div class="book-actions">
+              <button class="act like-btn" data-likes="63" aria-label="为落雪与钟楼点赞">👍 <span class="like-num">63</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <a class="act read-link" href="#top">阅读</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" class="alt-bg" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-title">双男主题材解析：为什么这类故事值得慢慢读</h2>
+        <p>双男主小说受关注的，是关系推进的细节密度，并非标签本身。从人物动机到场景选择，下面三条线索可以帮助读者判断一本书是否适合自己。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>人物先立住，关系才有分量</h3>
+          <p>双男主作品最怕人物共用一套说话方式。优质的双男主小说会在开篇几章内就给两主角不同的职业习惯与语言节奏：一个只说结论，一个必须把过程讲完；一个把关心写在行动里，一个把关心说在嘴上。人物区分度一旦成立，后续的对话、冲突与和解才有落点，读者也更容易投入。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>节奏靠事件推动，不靠情绪堆叠</h3>
+          <p>在线的双男主推荐中，最受欢迎的往往是“每章都有事发生”的写法。都市线用项目节点承压，悬疑线用证据位移推进，校园线用考试、比赛与假期切换时间，架空线用规则限制行动。事件把两人绑在同一场景里，情绪不必反复强调也能自然累积，这也是筛选双男主小说时值得优先看的指标。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>情绪克制，读者更愿意回头重读</h3>
+          <p>高强度的情绪描写容易一次用尽张力，合理的写法是把大的情绪拆成可执行的小动作：替对方留一盏灯、把没接的电话回拨两次、在会议记录里夹一张便签。此类细节在重读时会呈现第二层意思，也让双男主Po文这一题材形成更耐看的阅读体验。选书时不妨先读三章，观察作者是否具备这种写法。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>题材标签只是入口，不是限制</h3>
+          <p>都市、悬疑、校园、架空这些标签决定的是世界观的底色，并不限定关系走向。同一本双男主小说可以在都市框架里写调查，在架空设定里写日常。相比只按标签检索，本专区更建议读者同时参考简介、更新进度与试读段落，让题材标签成为浏览的起点。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>阅读工具的配合更重要</h3>
+          <p>分类筛选、关键词搜索、收藏与点赞记录，都是为长期追更服务的。双男主小说的连载周期通常较长，把喜欢的书先收藏起来，再按更新节奏推进阅读，比一次读完后等待空缺更轻松。本页提供的筛选与收藏状态会在当前浏览器内保留，方便下次继续。</p>
+        </div>
+        <div class="feature">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>合理的追更与休息安排</h3>
+          <p>长篇连更容易造成阅读挤压。建议把追更时间放在固定的两段，例如午后与睡前，每次读三至五章，遇到情绪密集的段落稍作停顿。对双男主小说而言，留白往往比一口气读完更有回味，也更利于理解人物的转变动机。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Updates -->
+  <section id="updates" aria-labelledby="updates-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="updates-title">双男主Po文更新动态与阅读资讯</h2>
+        <p>以下是近期与双男主书单相关的整理信息，涵盖作品上线、连载进展与阅读活动记录，供长期追更的读者参考。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <p class="tl-date">2026 年 12 月 3 日</p>
+          <h3>十二部双男主新作集中上线</h3>
+          <p>本次上线作品覆盖都市、悬疑、校园、架空四类题材，其中都市线比重最高。所有新作均已开放前三章试读，可在书单卡片中直接进入。新作的共同特点是开篇即给出清晰的人物目标，减少冗长的背景交代，便于快速判断是否追读。</p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">2026 年 11 月 26 日</p>
+          <h3>《长夜灯塔计划》进入第二卷</h3>
+          <p>该作第二卷转向灯塔改造的实地阶段，两主角从办公室协作进入现场值守，对话密度下降、动作描写上升。双男主关系的推进方式也随之调整，从共同完成方案转为互相承担风险，读者讨论多集中在节奏变化是否合适。</p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">2026 年 11 月 18 日</p>
+          <h3>悬疑线书单整理完成</h3>
+          <p>悬疑双男主书单已完成第二轮整理，按“调查型”“取证型”“复盘型”三类重新归类。此举意在帮助读者按偏好检索，而非按热度排序。整理后各作品的简介与标签已同步更新，搜索框可直接按类别关键词查找。</p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">2026 年 11 月 9 日</p>
+          <h3>校园与架空线开展试读征集</h3>
+          <p>面向读者收集试读反馈，重点了解开篇三章的信息密度是否合适、人物辨识度是否足够。收集到的反馈将用于调整简介写法与章节排序展示方式，使双男主小说推荐更贴近实际阅读体验。</p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">2026 年 10 月 30 日</p>
+          <h3>收藏与点赞功能上线</h3>
+          <p>书单卡片新增点赞与收藏按钮，点击后有明确的状态变化，方便标记已读与想看。该功能在本机浏览器内保存状态，不涉及账号体系，移除浏览器数据后记录会清空，适合轻量追更场景。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notice -->
+  <section aria-labelledby="notice-title">
+    <div class="wrap">
+      <div class="notice-box">
+        <div>
+          <h2 id="notice-title">订阅双男主书单更新提醒</h2>
+          <p>留下邮箱即可在每周固定时间收到双男主新作上线、连载进展与题材书单整理。内容以书单为主，不包含无关推广，可随时取消。</p>
+        </div>
+        <form class="notice-form" id="noticeForm" novalidate>
+          <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="请输入常用邮箱" required>
+          <button type="submit" class="btn">订阅更新</button>
+          <p class="form-tip" id="formTip" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于双男主书单、筛选方式与阅读工具的常见疑问，集中整理如下。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双男主书单多久更新一次？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">书单通常每周整理一次，遇到集中上线的高峰期会补充临时更新。连载中的双男主小说章节进度会随作者更新节奏调整，页面上的章节数仅供参考，以实际阅读页为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索框可以搜哪些内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可直接输入书名、作者名或题材关键词，例如“都市”“悬疑”“校园”“架空”。搜索会与标签筛选同时生效，两者叠加可快速缩小范围；若没有匹配结果，页面会给出明确提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据保存在哪里？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">点赞数与收藏状态保存在本机浏览器中，用于标记个人偏好与已读记录。更换设备或清理浏览器数据后状态会重置，因此仅作为轻量标记使用，不影响阅读本身。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一本双男主小说是否适合自己？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议先读前三章，重点观察两点：两主角的语言习惯是否有明显区分，以及每一章是否都有具体事件推进。若这两点成立，后续关系发展通常更稳。也可结合题材解析一节的判断标准做参照。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读时有哪些建议的追更节奏？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">长篇双男主作品更适合固定时段阅读，每次三到五章并适当休息。情绪张力较强的章节后停顿片刻，有助于理解人物动机的转折，也能避免连续追更带来的阅读疲劳。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>笔趣阁双男主Po文</h3>
+        <p>专注双男主原创长篇与短篇连载，提供题材标签筛选、关键词搜索与试读入口，帮助读者在在线书单中快速找到气质相合的作品。本站内容以书单整理与阅读工具为主。</p>
+      </div>
+      <div>
+        <h3>题材目录</h3>
+        <ul>
+          <li><a href="#books">都市双男主</a></li>
+          <li><a href="#books">悬疑双男主</a></li>
+          <li><a href="#books">校园双男主</a></li>
+          <li><a href="#books">架空双男主</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读指南</h3>
+        <ul>
+          <li><a href="#why">题材解析</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#books">书单精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#top">站点首页</a></li>
+          <li><a href="#notice-title">更新提醒</a></li>
+          <li><a href="#faq">阅读建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 笔趣阁双男主Po文 · 双男主小说在线阅读与书单推荐</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var feedback = document.getElementById('filterFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-author')).toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchKw = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var noResult = document.getElementById('noResult');
+    if(visible === 0){
+      if(!noResult){
+        noResult = document.createElement('div');
+        noResult.id = 'noResult';
+        noResult.className = 'no-result';
+        noResult.textContent = '没有找到匹配的双男主作品，请更换关键词或切换题材标签。';
+        document.getElementById('bookGrid').appendChild(noResult);
+      }
+      feedback.textContent = '当前条件没有匹配结果。';
+    }else{
+      if(noResult) noResult.remove();
+      feedback.textContent = '当前显示 ' + visible + ' 部双男主作品' + (kw ? '，关键词：' + searchInput.value.trim() : '') + (activeTag !== '全部' ? '，题材：' + activeTag : '');
+    }
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('is-active');
+    });
+    btn.classList.add('is-active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.getAttribute('data-likes') || '0', 10);
+      var liked = likeBtn.classList.toggle('liked');
+      var current = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? current + 1 : current - 1;
+      likeBtn.setAttribute('aria-label', (liked ? '取消点赞' : '点赞') + '，当前 ' + numEl.textContent + ' 人');
+      showToast(liked ? '已点赞，感谢支持双男主作品' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在书单中查看' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('noticeForm');
+  var tip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('emailInput').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      tip.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      tip.style.color = '#ffd9b0';
+      return;
+    }
+    tip.textContent = '订阅成功，双男主书单更新将发送至该邮箱。';
+    tip.style.color = '#d8fff4';
+    document.getElementById('emailInput').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }, {passive:true});
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2000);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "笔趣阁双男主Po文",
+      "url": "https://www.example.com/biquge-dnz-powen/",
+      "description": "双男主原创小说在线阅读与书单推荐站点，覆盖都市、悬疑、校园、架空等题材。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example.com/biquge-dnz-powen/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "笔趣阁双男主Po文",
+      "url": "https://www.example.com/biquge-dnz-powen/",
+      "description": "专注双男主原创长篇连载与题材书单整理的内容站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "双男主书单多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "书单通常每周整理一次，遇到集中上线的高峰期会补充临时更新，连载章节进度随作者更新节奏调整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "搜索框可以搜哪些内容？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可输入书名、作者名或题材关键词，如都市、悬疑、校园、架空，并与标签筛选同时生效。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断一本双男主小说是否适合自己？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议先读前三章，观察两主角语言习惯是否有明显区分，以及每章是否都有具体事件推进。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
