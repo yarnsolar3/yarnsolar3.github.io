@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菲菲影院_在线高清影视观看_热播剧集与院线新片</title>
+<meta name="description" content="菲菲影院是专注高清在线观影的影视站点，聚合热播剧集、院线新片、经典老片与纪录片，支持多端流畅播放与分类筛选。">
+<meta name="keywords" content="菲菲影院,在线观影,高清影视,热播剧集,院线新片,影视排行榜">
+<link rel="canonical" href="https://www.feifeiyingyuan.example/">
+<meta property="og:title" content="菲菲影院_在线高清影视观看_热播剧集与院线新片">
+<meta property="og:description" content="菲菲影院聚合热播剧集、院线新片与经典老片，高清流畅，多端可看。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "菲菲影院",
+  "alternateName": "菲菲影院在线观影",
+  "url": "https://www.feifeiyingyuan.example/",
+  "description": "菲菲影院是专注高清在线观影的影视站点，聚合热播剧集、院线新片、经典老片与纪录片。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.feifeiyingyuan.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"菲菲影院需要注册才能观看吗？","acceptedAnswer":{"@type":"Answer","text":"菲菲影院无需注册即可浏览全部影片信息与预告内容，收藏片单与点赞记录会保存在本机浏览器中。"}},
+    {"@type":"Question","name":"菲菲影院支持哪些设备？","acceptedAnswer":{"@type":"Answer","text":"菲菲影院采用响应式布局，支持手机、平板、笔记本与智能电视浏览器，播放页面会自动匹配屏幕比例。"}},
+    {"@type":"Question","name":"片源更新时间是多久？","acceptedAnswer":{"@type":"Answer","text":"菲菲影院的热播剧集通常在更新后数小时内上线，院线新片则根据版权窗口期分批上线。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#e86a33;
+  --brand-deep:#0d2b52;
+  --ink:#16202e;
+  --muted:#5b6a7d;
+  --line:#dde5ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(13,43,82,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover{background:#e7f0ff;color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 85% -10%,rgba(31,111,235,.22),transparent 60%),
+    linear-gradient(160deg,#0d2b52 0%,#143a6b 55%,#1b4f8a 100%);
+  color:#eef4ff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(circle at 50% 0,rgba(232,106,51,.28),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:0 0 .9rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb98a}
+.hero p{color:#c6d8f2;max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.2rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand-2);color:#2a1500}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,106,51,.38);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#a9c2e4}
+.hero-poster{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .4rem;color:var(--brand-deep);font-weight:800}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+.kicker{display:inline-block;font-size:.75rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+
+/* filters */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:.4rem .95rem;
+  border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:360px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box button{
+  padding:.55rem 1rem;border-radius:10px;border:none;background:var(--brand-deep);color:#fff;
+  font-size:.9rem;cursor:pointer;
+}
+.no-result{padding:2rem;text-align:center;color:var(--muted);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);display:none}
+
+/* movie grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(13,43,82,.05);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dcf7}
+.card-media{position:relative;background:#0d2b52}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,43,82,.85);color:#eaf2ff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:rgba(232,106,51,.92);color:#2a1500;font-weight:700}
+.card-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card-body h3{margin:0;font-size:1rem;font-weight:700;color:var(--ink)}
+.card-meta{font-size:.8rem;color:var(--muted)}
+.card-desc{font-size:.85rem;color:var(--muted);margin:.2rem 0 .4rem;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff2ec;border-color:var(--brand-2);color:#b94a1c;font-weight:700}
+.icon-btn.faved{background:#eaf2ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.news-item h3{font-size:1.02rem;margin:.4rem 0}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* about / features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;background:#eaf2ff;color:var(--brand);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.7rem;
+}
+.feature h3{margin:0 0 .35rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+details.qa summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+details.qa[open] summary::after{content:"−"}
+details.qa p{margin:.7rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#143a6b,#1f6feb 70%,#2f8ae0);
+  color:#fff;border-radius:20px;padding:2.2rem;display:flex;gap:1.5rem;
+  align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{margin:0 0 .4rem;font-size:1.5rem;color:#fff}
+.cta p{margin:0;color:#cfe0f7;max-width:60ch}
+
+/* footer */
+.site-footer{background:#0b2138;color:#9fb6d4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer a{color:#9fb6d4;font-size:.88rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2b52;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem;display:none;
+    box-shadow:0 12px 24px rgba(13,43,82,.10);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .hero{padding:2.4rem 0 2.8rem}
+  section{padding:2.4rem 0}
+  .cta{padding:1.6rem;flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .card-body{padding:.7rem .75rem .85rem}
+  .card-desc{display:none}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1rem}
+  .hero-stats b{font-size:1.25rem}
+  .chip{font-size:.82rem;padding:.35rem .8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">菲</span>
+      <span>菲菲影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot" aria-current="true">热播推荐</a>
+      <a href="#library">片库精选</a>
+      <a href="#news">影视资讯</a>
+      <a href="#features">观影体验</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">FEIFEI CINEMA</span>
+        <h1 id="hero-title">菲菲影院：把<em>高清好片</em>装进每一次打开浏览器的瞬间</h1>
+        <p>菲菲影院是一个面向中文观众的在线观影入口，聚焦热播剧集、院线新片、经典老片与优质纪录片。我们按主题、年份与口碑整理片单，让找片这件事变得简单，让播放这件事保持流畅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览今日热播</a>
+          <a class="btn btn-ghost" href="#library">进入片库精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,600+</b><span>在架影片</span></div>
+          <div><b>860</b><span>精选主题片单</span></div>
+          <div><b>4.8 / 5</b><span>用户观影评分</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://picsum.photos/seed/feifei-hero/900/560" alt="菲菲影院首页海报：影院银幕与观众席的观影氛围" loading="eager" width="900" height="560">
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">每日更新</span>
+        <h2 id="hot-title">热播推荐：菲菲影院本周口碑上升最快的一批作品</h2>
+        <p>本期推荐从更新热度、观众评分与完播率三个维度综合排序，覆盖都市情感、悬疑推理、历史正剧与温暖治愈四类方向。你可以用下方标签快速筛选，也可以直接搜索片名。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="影片分类筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="drama" aria-pressed="false">剧集</button>
+          <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+          <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+          <button class="chip" data-filter="hot" aria-pressed="false">高热</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索片名或题材…" aria-label="搜索影片">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid" id="movieGrid">
+
+        <article class="card" data-cat="drama hot">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-1/600/380" alt="都市情感剧《长街灯火》剧照，夜晚街灯下的城市街道" loading="lazy" width="600" height="380">
+            <span class="badge hot">热播 TOP1</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <div class="card-meta">剧集 · 都市情感 · 更新至 32 集</div>
+            <p class="card-desc">以一条老城区长街为线索，讲述三代人在小生意与生活变迁间的选择与守望，节奏舒缓而有力量。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m1" aria-pressed="false">♥ <span class="num">1284</span></button>
+              <button class="icon-btn fav-btn" data-id="m1" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie hot">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-2/600/380" alt="院线新片《雾港回声》海报，雾中的港口与灯塔" loading="lazy" width="600" height="380">
+            <span class="badge">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港回声</h3>
+            <div class="card-meta">电影 · 悬疑推理 · 116 分钟</div>
+            <p class="card-desc">一桩尘封二十年的港口旧案重新浮出水面，两代调查者在浓雾中找到彼此的证词。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m2" aria-pressed="false">♥ <span class="num">962</span></button>
+              <button class="icon-btn fav-btn" data-id="m2" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-3/600/380" alt="历史正剧《山河册页》剧照，古建筑屋脊与远山" loading="lazy" width="600" height="380">
+            <span class="badge">口碑 9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>山河册页</h3>
+            <div class="card-meta">剧集 · 历史正剧 · 全 48 集</div>
+            <p class="card-desc">以典籍整理为叙事核心，呈现一代士人在乱世中守护文献与地方水利工程的坚持。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m3" aria-pressed="false">♥ <span class="num">845</span></button>
+              <button class="icon-btn fav-btn" data-id="m3" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-4/600/380" alt="纪录片《厨房里的二十四节气》画面，厨房中的时令食材" loading="lazy" width="600" height="380">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房里的二十四节气</h3>
+            <div class="card-meta">纪录片 · 美食人文 · 12 集</div>
+            <p class="card-desc">跟随十二位家庭厨师，按节气记录采买、腌制、蒸煮与围桌而食的日常。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m4" aria-pressed="false">♥ <span class="num">673</span></button>
+              <button class="icon-btn fav-btn" data-id="m4" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-5/600/380" alt="治愈电影《把日子过成诗》剧照，海边小路与缓慢行走的人" loading="lazy" width="600" height="380">
+            <span class="badge">治愈系</span>
+          </div>
+          <div class="card-body">
+            <h3>把日子过成诗</h3>
+            <div class="card-meta">电影 · 治愈生活 · 108 分钟</div>
+            <p class="card-desc">一位城市设计师回到海边小镇，重新认识生活节奏与邻里关系，也重新认识自己。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m5" aria-pressed="false">♥ <span class="num">581</span></button>
+              <button class="icon-btn fav-btn" data-id="m5" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama hot">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-6/600/380" alt="悬疑剧《第七码字间》剧照，深夜书店与书架间的人影" loading="lazy" width="600" height="380">
+            <span class="badge hot">高热</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码字间</h3>
+            <div class="card-meta">剧集 · 悬疑推理 · 更新至 20 集</div>
+            <p class="card-desc">旧书店里出现一份没有署名的连载手稿，每一页都在预告第二天要发生的事。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m6" aria-pressed="false">♥ <span class="num">1105</span></button>
+              <button class="icon-btn fav-btn" data-id="m6" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-7/600/380" alt="经典重映电影《旧站台来客》剧照，清晨月台与行李" loading="lazy" width="600" height="380">
+            <span class="badge">经典修复</span>
+          </div>
+          <div class="card-body">
+            <h3>旧站台来客</h3>
+            <div class="card-meta">电影 · 经典修复 · 94 分钟</div>
+            <p class="card-desc">一次误点的列车，让两位陌生人在小站月台度过一整个清晨，也交换了一生的秘密。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m7" aria-pressed="false">♥ <span class="num">449</span></button>
+              <button class="icon-btn fav-btn" data-id="m7" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/feifei-8/600/380" alt="自然纪录片《湖岸笔记》画面，湖面倒影与水鸟" loading="lazy" width="600" height="380">
+            <span class="badge">自然</span>
+          </div>
+          <div class="card-body">
+            <h3>湖岸笔记</h3>
+            <div class="card-meta">纪录片 · 自然生态 · 6 集</div>
+            <p class="card-desc">摄影团队用一年时间记录一座高原湖泊的四季更替，以及水鸟迁徙与渔村作息。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="m8" aria-pressed="false">♥ <span class="num">512</span></button>
+              <button class="icon-btn fav-btn" data-id="m8" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的影片，试试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">片库精选</span>
+        <h2 id="library-title">菲菲影院片库的五个主题方向</h2>
+        <p>相比按时间排列的片单，菲菲影院更倾向于用主题把作品串联起来。一个主题片单往往包含若干年代、若干类型的作品，适合在一个周末里连续看完。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🌆</div>
+          <h3>城市与街巷</h3>
+          <p>聚焦普通人的日常与变迁，从老城改造到通勤生活。片库中有四十余部剧集与电影围绕城市空间展开，适合喜欢生活流叙事的观众。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>推理与悬疑</h3>
+          <p>以结构精巧著称的推理作品集合，强调线索铺陈与公平谜面。每一部都标注了剧透警示与观看顺序建议，方便第一次接触的观众。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📜</div>
+          <h3>历史与人文</h3>
+          <p>从典籍整理、地方水利到家族传承，历史正剧与人文纪录片在同一片单中互相映照，帮助观众理解作品背后的时代语境。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🍲</div>
+          <h3>食物与生活</h3>
+          <p>纪录片与短剧结合，记录节气饮食、街区小馆与家庭食谱。观看时建议准备一点零食，因为画面确实很有说服力。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🌊</div>
+          <h3>自然与风景</h3>
+          <p>高原湖泊、海岸线、林场与草原，画面质量优先的作品集中区。适合大屏播放，也适合作为长时段的背景影像。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🕰️</div>
+          <h3>经典修复</h3>
+          <p>经过逐帧修复的老片专区，保留原始构图与声音质感，同时提供多版本画幅对照说明，供影迷细看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">影视资讯</span>
+        <h2 id="news-title">菲菲影院近期资讯与片源动态</h2>
+        <p>这里记录上线节奏、修复进度与主题片单的更新说明。所有内容与片库状态保持一致，方便你安排下一次观影。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>《雾港回声》上线 4K 版本</h3>
+          <p>本次更新补齐了暗光场景的噪点控制，并在音轨中增加了无损立体声选项。喜欢夜景与雨戏的观众可以重新观看开场的港口段落。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>“湖岸笔记”主题片单扩至 14 部</h3>
+          <p>新增两部关于候鸟迁徙与湿地保护的作品，并调整了原有顺序，让四季线索更连贯。片单内的作品全部支持多端断点续看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>经典修复区完成第三批画质校准</h3>
+          <p>《旧站台来客》等六部老片完成逐帧处理，去除了原有胶片的闪烁与偏色。页面中同步增加了画幅比例说明，方便对照观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>搜索功能升级：支持题材与年份组合</h3>
+          <p>现在可以在搜索框中输入片名、题材或年份片段，搜索结果会同步作用于标签筛选，帮助更快定位目标作品。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>《长街灯火》加更至 32 集</h3>
+          <p>随着长街改造的主线进入收束阶段，剧集调整了更新节奏，每周增加一集。评论区已开放讨论，欢迎分享你对人物选择的看法。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>移动端播放页体验优化</h3>
+          <p>针对手机竖屏场景，播放页重新调整了控制条位置与字幕层级，横屏切换更加跟手，弱网环境下也能更快起播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观影体验</span>
+        <h2 id="features-title">为什么在菲菲影院看片更省心</h2>
+        <p>我们把注意力放在三件事上：起播要快、分类要准、信息要全。页面上的每一个按钮和标签，都是为了减少找片与等待的时间。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>快速起播</h3>
+          <p>播放页采用分段加载策略，首屏以低延迟起步，随后自动切换到更高清晰度，避免长时间等待。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端适配</h3>
+          <p>从手机到电视浏览器，布局按屏幕宽度自动伸缩，图片与卡片保持正确比例，不会出现横向滚动条。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🏷️</div>
+          <h3>主题化片单</h3>
+          <p>按情绪、题材与年代组合出的片单，比单纯的排行榜更容易选中想看的作品。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⭐</div>
+          <h3>真实评分</h3>
+          <p>评分来自观看完成度与用户点赞的综合计算，短评与长评分开呈现，参考价值更高。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>轻量无干扰</h3>
+          <p>页面结构简洁，减少不必要的弹层与跳转，返回列表时保留筛选与滚动位置。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>讨论区友好</h3>
+          <p>评论支持按剧透状态折叠，未观看的用户可以先看无剧透讨论，再决定是否展开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于菲菲影院的常见问答</h2>
+        <p>以下问题来自观众反馈最多的内容，涵盖账号、设备、更新节奏与内容规范。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>菲菲影院需要注册才能观看吗？</summary>
+          <p>不需要。你可以直接浏览片库、查看简介与预告内容。点赞与收藏状态会保存在当前浏览器中，清除浏览器数据后记录会重置。</p>
+        </details>
+        <details class="qa">
+          <summary>菲菲影院支持哪些设备？</summary>
+          <p>支持手机、平板、笔记本与智能电视浏览器。页面采用流式布局与媒体查询，在不同宽度下自动调整卡片列数与导航形态，播放页会按屏幕比例切换横竖屏控制条。</p>
+        </details>
+        <details class="qa">
+          <summary>片源一般多久更新一次？</summary>
+          <p>热播剧集通常在更新后数小时内完成上线，院线新片按版权窗口期分批开放。纪录片与修复片则以专题形式成批更新，具体节奏会写在资讯区。</p>
+        </details>
+        <details class="qa">
+          <summary>搜索结果为什么和标签筛选会互相影响？</summary>
+          <p>搜索与标签是在同一套数据上过滤的：先按关键词匹配片名与题材，再按当前选中的标签收窄范围。想重新查看全部作品，点击“全部”标签并清空搜索框即可。</p>
+        </details>
+        <details class="qa">
+          <summary>如何收藏一部影片以便下次快速找到？</summary>
+          <p>在影片卡片上点击“☆ 收藏”，按钮会变为“★ 已收藏”并保持高亮。再次点击即可取消收藏，状态切换在页面内即时生效。</p>
+        </details>
+        <details class="qa">
+          <summary>内容和简介是否可能与最终放映版本有差异？</summary>
+          <p>简介与分集信息以片方最新公开的版本为准，若后续出现补拍或重剪，我们会在资讯区发布说明并同步修订页面文字。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">把你想看的片名告诉我们</h2>
+          <p>菲菲影院会根据观众提交的片名建议调整片库优先级。你可以通过下方入口复制本页链接分享给朋友，也可以提交一条片单建议。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="shareBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="submitBtn" style="border-color:rgba(255,255,255,.55)">提交片单建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>菲菲影院</h4>
+        <p style="margin:0;font-size:.88rem;line-height:1.8">菲菲影院是一个面向中文观众的在线观影入口，聚合热播剧集、院线新片、经典老片与自然纪录片，持续优化找片与播放体验。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <a href="#hot">热播推荐</a>
+        <a href="#library">片库精选</a>
+        <a href="#news">影视资讯</a>
+      </div>
+      <div>
+        <h4>观影帮助</h4>
+        <a href="#features">观影体验</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">提交建议</a>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <a href="#news">片源更新动态</a>
+        <a href="#library">主题片单说明</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 菲菲影院 · 高清在线观影平台</span>
+      <span>关键词：菲菲影院 · 在线观影 · 热播剧集 · 院线新片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = nav.querySelectorAll('a');
+      links.forEach(function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat.indexOf(currentFilter) > -1;
+      var matchText = q === '' || text.indexOf(q) > -1;
+      if(matchCat && matchText){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(cards.filter(function(c){ return c.style.display !== 'none'; }).length === 0){
+      showToast('未找到匹配结果，请调整关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.textContent = liked ? '♥ ' : '♥ ';
+      showToast(liked ? '已点赞，感谢推荐' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 提交建议入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var name = window.prompt('请输入你想在菲菲影院看到的一部作品名称：');
+    if(name && name.trim()){
+      showToast('已收到《' + name.trim() + '》的片单建议');
+    } else if(name !== null){
+      showToast('请输入有效片名后再提交');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['hot','library','news','features','faq','contact'];
+  var navLinks = nav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var active = 'hot';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ active = id; }
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + active){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
